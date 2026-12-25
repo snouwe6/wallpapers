@@ -2563,5 +2563,11 @@
                                    "from_":  "car/car-nfsu2-magazine-cover-power-force-fed.png",
                                    "to":  "car/car-nfsu2-power-techniques-magazine-cover-force-fed.png"
                                }
-                           ]
+                           ],
+    "renames_2026-12-25":  [
+                              {
+                                  "from_":  "anime/Luminous Starfall Over Cloud Seas.png",
+                                  "to":  "anime/anime-starfall-comet-night-sky-cloud-sea-blue.png"
+                              }
+                          ]
 }

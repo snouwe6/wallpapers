@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/wallpapers-207-0d0d0f?style=flat-square">
+  <img src="https://img.shields.io/badge/wallpapers-208-0d0d0f?style=flat-square">
   <img src="https://img.shields.io/badge/forza%20screenshots-34-0d0d0f?style=flat-square">
-  <img src="https://img.shields.io/badge/night%20shots-43-0d0d0f?style=flat-square">
+  <img src="https://img.shields.io/badge/night%20shots-44-0d0d0f?style=flat-square">
   <img src="https://img.shields.io/badge/actually%20stock%20AE86s-0-8b0000?style=flat-square">
 </p>
 
@@ -54,7 +54,7 @@ the full old name → new name map lives in [`_manifest.json`](_manifest.json), 
 <img src=".github/previews/car.jpg" width="100%">
 
 ### anime
-42 · chainsaw man, evangelion, lain, a lot of girls standing in fields looking at clouds.
+43 · chainsaw man, evangelion, lain, a lot of girls standing in fields looking at clouds.
 
 <img src=".github/previews/anime.jpg" width="100%">
 

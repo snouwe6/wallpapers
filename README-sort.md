@@ -39,3 +39,6 @@ Filenames are `<folder>-<descriptive-slug>.<ext>`, e.g.
 - Damaged downloads (bottom part grey when decoded): anime/anime-flower-girl-purple-hair-poster.jpg,
   anime/anime-girl-hillside-grassland-rainbow.jpg, anime/anime-kids-tandem-bike-seaside-fuji-day.jpg.
   Re-download them if you have the source.
+
+## Added 2026-12-25
+- `Luminous Starfall Over Cloud Seas.png` -> `anime/anime-starfall-comet-night-sky-cloud-sea-blue.png` (viewed: a falling star over a sea of clouds).
